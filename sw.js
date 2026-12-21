@@ -1,4 +1,4 @@
-const CACHE = 'skillstep-app-v1.2.0';
+const CACHE = 'skillstep-app-v1.3.0';
 const ASSETS = ['/', '/index.html', '/app.js', '/refresh.css', '/pwa.js', '/cloud.js', '/commercial.js', '/manifest.webmanifest', '/stepbot.png', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'];
 const allowed = new Set(ASSETS);
 self.addEventListener('install', event => {
